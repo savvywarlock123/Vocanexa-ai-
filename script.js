@@ -292,3 +292,34 @@ contactForm.addEventListener("submit", function (event) {
 // ==========================================
 
 console.log("VocaNexa AI JavaScript loaded successfully!");
+// ==========================================
+// 8. FORGOT PASSWORD FORM
+// ==========================================
+
+const forgotPasswordForm = document.getElementById(
+"forgot-password-form"
+);
+
+if (forgotPasswordForm) {
+
+forgotPasswordForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    const email = document.getElementById("reset-email").value.trim();
+
+    const status = document.getElementById("reset-status");
+
+    if (!email) {
+
+        status.textContent = "Please enter your email address.";
+        return;
+
+    }
+
+    status.textContent =
+        "Password recovery service is not connected yet. Please contact support.";
+
+});
+
+}
