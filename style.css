@@ -735,3 +735,161 @@ padding: 65px 6%;
 }
 
 }
+/* =================================
+VOCANEXA AI MEETINGS PAGE
+================================= */
+
+.meeting-hero {
+text-align: center;
+padding: 100px 8% 85px;
+background:
+radial-gradient(circle at center,
+rgba(22,200,245,0.13), transparent 55%),
+var(--background);
+}
+
+.meeting-hero h1 {
+font-size: clamp(35px, 5vw, 55px);
+margin: 20px 0;
+}
+
+.meeting-hero h1 span {
+color: var(--primary);
+}
+
+.meeting-hero p {
+max-width: 680px;
+margin: 0 auto 30px;
+color: var(--muted);
+}
+
+.meeting-features {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+padding: 70px 8%;
+}
+
+.meeting-card {
+padding: 30px 25px;
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 13px;
+transition: 0.3s;
+}
+
+.meeting-card:hover {
+transform: translateY(-6px);
+border-color: var(--primary);
+}
+
+.meeting-icon {
+width: 55px;
+height: 55px;
+display: grid;
+place-items: center;
+border-radius: 12px;
+background: rgba(22,200,245,0.12);
+font-size: 27px;
+margin-bottom: 20px;
+}
+
+.meeting-card h2 {
+font-size: 18px;
+margin-bottom: 12px;
+}
+
+.meeting-card p {
+color: var(--muted);
+font-size: 13px;
+margin-bottom: 20px;
+}
+
+.meeting-workflow {
+text-align: center;
+padding: 85px 8%;
+background: #0a1727;
+}
+
+.meeting-workflow h2 {
+font-size: 32px;
+margin: 15px 0 40px;
+}
+
+.workflow-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.workflow-step {
+padding: 25px 15px;
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 10px;
+}
+
+.workflow-step > span {
+color: var(--primary);
+font-size: 25px;
+font-weight: 800;
+}
+
+.workflow-step h3 {
+margin: 12px 0;
+font-size: 16px;
+}
+
+.workflow-step p {
+color: var(--muted);
+font-size: 12px;
+}
+
+.meeting-cta {
+text-align: center;
+padding: 80px 8%;
+background: linear-gradient(120deg, #102b4b, #101c3c);
+}
+
+.meeting-cta h2 {
+font-size: 30px;
+margin-bottom: 12px;
+}
+
+.meeting-cta p {
+color: var(--muted);
+margin: 0 auto 25px;
+max-width: 650px;
+}
+
+@media (max-width: 850px) {
+.meeting-features {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.workflow-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+}
+
+@media (max-width: 520px) {
+.meeting-hero {
+padding: 65px 6%;
+}
+
+.meeting-features {
+    grid-template-columns: 1fr;
+    padding: 50px 6%;
+}
+
+.workflow-grid {
+    grid-template-columns: 1fr;
+}
+
+.meeting-workflow,
+.meeting-cta {
+    padding: 60px 6%;
+}
+
+}
