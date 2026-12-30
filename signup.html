@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Create Account | VocaNexa AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><header class="site-header"><a href="index.html" class="brand">
+    <img src="vocanexa-logo.jpg" alt="VocaNexa AI Logo">
+    <span>VocaNexa AI</span>
+</a>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="translator.html">Translator</a>
+    <a href="voice-ai.html">Voice AI</a>
+    <a href="meetings.html">Meetings</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+</header><main class="auth-page"><section class="auth-container">
+
+    <div class="auth-heading">
+
+        <span class="section-label">JOIN VOCANEXA AI</span>
+
+        <h1>Create Account</h1>
+
+        <p>
+            Create your account and become part of a
+            smarter communication experience.
+        </p>
+
+    </div>
+
+
+    <form id="signup-form">
+
+        <div class="auth-form-group">
+
+            <label for="signup-name">Full Name</label>
+
+            <input
+                type="text"
+                id="signup-name"
+                placeholder="Enter your full name"
+                required
+                autocomplete="name"
+            >
+
+        </div>
+
+
+        <div class="auth-form-group">
+
+            <label for="signup-email">Email Address</label>
+
+            <input
+                type="email"
+                id="signup-email"
+                placeholder="Enter your email address"
+                required
+                autocomplete="email"
+            >
+
+        </div>
+
+
+        <div class="auth-form-group">
+
+            <label for="signup-password">Password</label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="signup-password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                    autocomplete="new-password"
+                >
+
+                <button
+                    type="button"
+                    class="toggle-signup-password"
+                    data-target="signup-password">
+                    Show
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="auth-form-group">
+
+            <label for="confirm-password">
+                Confirm Password
+            </label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm your password"
+                    minlength="8"
+                    required
+                    autocomplete="new-password"
+                >
+
+                <button
+                    type="button"
+                    class="toggle-signup-password"
+                    data-target="confirm-password">
+                    Show
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="signup-terms">
+
+            <label>
+
+                <input
+                    type="checkbox"
+                    id="accept-terms"
+                    required
+                >
+
+                I agree to the
+                <a href="terms.html">Terms and Conditions</a>
+                and
+                <a href="privacy.html">Privacy Policy</a>.
+
+            </label>
+
+        </div>
+
+
+        <button type="submit" class="auth-submit">
+            Create Account
+        </button>
+
+        <p id="signup-status" aria-live="polite"></p>
+
+    </form>
+
+
+    <div class="auth-switch">
+
+        <p>
+            Already have an account?
+            <a href="login.html">Sign In</a>
+        </p>
+
+    </div>
+
+
+    <div class="auth-home-link">
+
+        <a href="index.html">← Back to Home</a>
+
+    </div>
+
+</section>
+
+</main><footer><p>© 2026 VocaNexa AI. All rights reserved.</p>
+
+<p>Made by PROMESSE Revival Omega</p>
+
+</footer><script src="script.js"></script></body>
+</html>
