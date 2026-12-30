@@ -574,3 +574,164 @@ font-size: 17px;
         min-height: 150px;
     }
 }
+/* =================================
+VOCANEXA AI VOICE PAGE
+================================= */
+
+.voice-hero {
+text-align: center;
+padding: 95px 8% 75px;
+background:
+radial-gradient(circle at center,
+rgba(22,200,245,0.13), transparent 55%),
+var(--background);
+}
+
+.voice-hero h1 {
+font-size: clamp(35px, 5vw, 55px);
+margin: 20px 0;
+}
+
+.voice-hero h1 span {
+color: var(--primary);
+}
+
+.voice-hero p {
+max-width: 650px;
+margin: auto;
+color: var(--muted);
+}
+
+.voice-features {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+padding: 65px 8%;
+}
+
+.voice-card {
+padding: 35px 25px;
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 13px;
+transition: 0.3s;
+}
+
+.voice-card:hover {
+transform: translateY(-6px);
+border-color: var(--primary);
+}
+
+.voice-icon {
+width: 58px;
+height: 58px;
+display: grid;
+place-items: center;
+border-radius: 12px;
+background: rgba(22,200,245,0.12);
+font-size: 28px;
+margin-bottom: 22px;
+}
+
+.voice-card h2 {
+font-size: 19px;
+margin-bottom: 12px;
+}
+
+.voice-card p {
+color: var(--muted);
+font-size: 13px;
+margin-bottom: 22px;
+}
+
+.feature-status {
+display: inline-block;
+padding: 6px 12px;
+color: var(--primary);
+background: rgba(22,200,245,0.1);
+border-radius: 20px;
+font-size: 11px;
+font-weight: 700;
+}
+
+.voice-process {
+padding: 80px 8%;
+text-align: center;
+background: #0a1727;
+}
+
+.voice-process h2 {
+font-size: 32px;
+margin: 15px 0 40px;
+}
+
+.process-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.process-step {
+padding: 25px 15px;
+border: 1px solid var(--border);
+border-radius: 10px;
+background: var(--surface);
+}
+
+.process-step > span {
+color: var(--primary);
+font-size: 25px;
+font-weight: 800;
+}
+
+.process-step h3 {
+margin: 12px 0;
+}
+
+.process-step p {
+color: var(--muted);
+font-size: 12px;
+}
+
+.voice-cta {
+text-align: center;
+padding: 75px 8%;
+background: linear-gradient(120deg, #102b4b, #101c3c);
+}
+
+.voice-cta h2 {
+font-size: 30px;
+margin-bottom: 12px;
+}
+
+.voice-cta p {
+color: var(--muted);
+margin-bottom: 25px;
+}
+
+@media (max-width: 850px) {
+.voice-features {
+grid-template-columns: 1fr;
+}
+
+.process-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+}
+
+@media (max-width: 480px) {
+.voice-hero {
+padding: 65px 6%;
+}
+
+.process-grid {
+    grid-template-columns: 1fr;
+}
+
+.voice-process,
+.voice-cta {
+    padding: 60px 6%;
+}
+
+}
