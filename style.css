@@ -893,3 +893,126 @@ padding: 65px 6%;
 }
 
 }
+/* ABOUT PAGE */
+
+.about-page {
+padding: 40px 8%;
+}
+
+.about-hero {
+text-align: center;
+padding: 65px 20px;
+}
+
+.section-label {
+color: #00c8ff;
+font-size: 13px;
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.about-hero h1 {
+font-size: 42px;
+margin: 20px 0;
+}
+
+.about-hero p,
+.about-mission p,
+.about-contact p {
+color: #b9c6d8;
+line-height: 1.8;
+}
+
+.about-mission {
+text-align: center;
+max-width: 850px;
+margin: 20px auto 70px;
+}
+
+.about-mission h2,
+.about-contact h2 {
+color: #00c8ff;
+}
+
+.creator-section {
+display: grid;
+grid-template-columns: 1fr 1.4fr;
+gap: 50px;
+align-items: center;
+padding: 40px 0;
+}
+
+.creator-image {
+text-align: center;
+}
+
+.creator-image img {
+width: 100%;
+max-width: 380px;
+border-radius: 18px;
+border: 2px solid #087bff;
+}
+
+.creator-image p {
+color: #00c8ff;
+font-weight: bold;
+margin-top: 15px;
+}
+
+.creator-information h2 {
+font-size: 30px;
+margin: 15px 0;
+}
+
+.creator-information p,
+.creator-information li {
+color: #b9c6d8;
+line-height: 1.8;
+}
+
+.creator-information h3 {
+color: #00c8ff;
+}
+
+.creator-information ul {
+padding-left: 22px;
+}
+
+.about-contact {
+text-align: center;
+padding: 55px 20px;
+margin-top: 40px;
+background: #071b35;
+border-radius: 15px;
+}
+
+.about-contact a {
+color: #00c8ff;
+text-decoration: none;
+font-weight: bold;
+}
+
+.about-contact-button {
+display: inline-block;
+background: #087bff;
+color: white;
+padding: 12px 22px;
+border-radius: 8px;
+text-decoration: none;
+margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+.creator-section {
+grid-template-columns: 1fr;
+}
+
+.about-hero h1 {
+    font-size: 30px;
+}
+
+.about-page {
+    padding: 25px 5%;
+}
+
+}
