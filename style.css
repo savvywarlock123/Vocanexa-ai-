@@ -1165,3 +1165,12 @@ margin-top: 15px;
 text-align: center;
 font-size: 14px;
 }
+/* FORGOT PASSWORD PAGE */
+
+#reset-status {
+text-align: center;
+margin-top: 18px;
+color: #00c8ff;
+font-size: 14px;
+line-height: 1.6;
+}
