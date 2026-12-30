@@ -1174,3 +1174,75 @@ color: #00c8ff;
 font-size: 14px;
 line-height: 1.6;
 }
+/* LEGAL INFORMATION PAGES */
+
+.legal-page {
+padding: 40px 8%;
+}
+
+.legal-hero {
+text-align: center;
+padding: 50px 20px;
+}
+
+.legal-hero h1 {
+font-size: 38px;
+margin: 18px 0;
+}
+
+.legal-hero p,
+.legal-hero small {
+color: #b9c6d8;
+line-height: 1.8;
+}
+
+.legal-content {
+max-width: 900px;
+margin: 30px auto;
+}
+
+.legal-content section {
+margin-bottom: 35px;
+}
+
+.legal-content h2 {
+color: #00c8ff;
+margin-bottom: 12px;
+}
+
+.legal-content p,
+.legal-content li {
+color: #b9c6d8;
+line-height: 1.9;
+}
+
+.legal-content ul {
+padding-left: 25px;
+}
+
+.legal-content a {
+color: #00c8ff;
+text-decoration: none;
+}
+
+.legal-back {
+text-align: center;
+margin: 45px 0;
+}
+
+.legal-back a {
+color: #00c8ff;
+text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+.legal-page {
+    padding: 25px 5%;
+}
+
+.legal-hero h1 {
+    font-size: 30px;
+}
+
+}
