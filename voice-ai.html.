@@ -16,7 +16,7 @@
     <nav class="navigation">
         <a href="index.html">Home</a>
         <a href="translator.html">Translator</a>
-        <a href="voice-ai.html">Voice AI</a>
+        <a href="voice-ai.html"class="active>Voice AI</a>
         <a href="meetings.html">Meetings</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
