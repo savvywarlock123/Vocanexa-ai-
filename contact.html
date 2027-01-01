@@ -1,244 +1,229 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact | VocaNexa AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css">
+    <title>Contact | VocaNexa AI</title>
 
-</head><body><!-- HEADER -->
-<header class="site-header">
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <a href="index.html" class="brand">
-        <img src="vocanexa-logo.jpg" alt="VocaNexa AI Logo">
-        <span>VocaNexa <strong>AI</strong></span>
-    </a>
+<body>
 
-    <nav class="navigation">
-        <a href="index.html">Home</a>
-        <a href="translator.html">Translator</a>
-        <a href="voice-ai.html">Voice AI</a>
-        <a href="meetings.html">Meetings</a>
-        <a href="about.html">About</a>
-        <a href="contact.html"class="active>Contact</a>
-    </nav>
+    <!-- HEADER -->
+    <header class="site-header">
 
-    <a href="login.html" class="login-button">Sign In</a>
+        <a href="index.html" class="brand">
+            <img src="vocanexa-logo.jpg" alt="VocaNexa AI Logo">
+            <span>VocaNexa <strong>AI</strong></span>
+        </a>
 
-</header>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="translator.html">Translator</a>
+            <a href="voice-ai.html">Voice AI</a>
+            <a href="meetings.html">Meetings</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
 
+        <a href="login.html" class="login-button">Sign In</a>
 
-<!-- MAIN CONTACT PAGE -->
-<main class="contact-page">
-
-    <!-- INTRODUCTION -->
-    <section class="contact-hero">
-
-        <span class="section-label">CONTACT US</span>
-
-        <h1>Let's Connect</h1>
-
-        <p>
-            Have a question, suggestion or idea?
-            We would be happy to hear from you.
-            Contact VocaNexa AI and let's build better
-            communication together.
-        </p>
-
-    </section>
+    </header>
 
 
-    <!-- CONTACT CONTENT -->
-    <section class="contact-container">
+    <!-- MAIN CONTACT PAGE -->
+    <main class="contact-page">
 
-        <!-- CONTACT INFORMATION -->
-        <div class="contact-information">
+        <section class="contact-hero">
 
-            <h2>Get in Touch</h2>
+            <span class="section-label">CONTACT US</span>
+
+            <h1>Let's Connect</h1>
 
             <p>
-                You can contact the creator of VocaNexa AI
-                through the email address below.
+                Have a question, suggestion or idea?
+                We would be happy to hear from you.
+                Contact VocaNexa AI and let's build better
+                communication together.
             </p>
 
-            <div class="contact-detail">
+        </section>
 
-                <h3>Email Address</h3>
 
-                <a href="mailto:mnice9390@gmail.com">
-                    mnice9390@gmail.com
+        <!-- CONTACT CONTENT -->
+        <section class="contact-container">
+
+            <div class="contact-information">
+
+                <h2>Get in Touch</h2>
+
+                <p>
+                    You can contact the creator of VocaNexa AI
+                    through the email address below.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>Email Address</h3>
+
+                    <a href="mailto:mnice9390@gmail.com">
+                        mnice9390@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Project</h3>
+                    <p>VocaNexa AI</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Creator</h3>
+                    <p>PROMESSE Revival Omega</p>
+                </div>
+
+                <a href="mailto:mnice9390@gmail.com"
+                   class="contact-email-button">
+                    Send an Email
                 </a>
 
             </div>
 
-            <div class="contact-detail">
 
-                <h3>Project</h3>
+            <!-- CONTACT FORM -->
+            <div class="contact-form-section">
 
-                <p>VocaNexa AI</p>
+                <h2>Send a Message</h2>
+
+                <p>
+                    Fill in the fields below to prepare your message.
+                </p>
+
+                <form id="contact-form">
+
+                    <div class="form-group">
+
+                        <label for="contact-name">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="contact-name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-email">Your Email</label>
+
+                        <input
+                            type="email"
+                            id="contact-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="contact-subject"
+                            placeholder="Enter message subject"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-message">Your Message</label>
+
+                        <textarea
+                            id="contact-message"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        Prepare Message
+                    </button>
+
+                    <p id="contact-status" aria-live="polite"></p>
+
+                </form>
 
             </div>
 
-            <div class="contact-detail">
-
-                <h3>Creator</h3>
-
-                <p>PROMESSE Revival Omega</p>
-
-            </div>
-
-            <a href="mailto:mnice9390@gmail.com"
-               class="contact-email-button">
-                Send an Email
-            </a>
-
-        </div>
+        </section>
 
 
-        <!-- CONTACT FORM -->
-        <div class="contact-form-section">
+        <section class="contact-bottom">
 
-            <h2>Send a Message</h2>
+            <h2>Thank You for Your Interest</h2>
 
             <p>
-                Fill in the fields below to prepare your message.
+                Your ideas and feedback can help VocaNexa AI
+                continue developing innovative language technology.
             </p>
 
-            <form id="contact-form">
+        </section>
 
-                <div class="form-group">
-
-                    <label for="contact-name">
-                        Your Name
-                    </label>
-
-                    <input
-                        type="text"
-                        id="contact-name"
-                        placeholder="Enter your name"
-                        required
-                    >
-
-                </div>
+    </main>
 
 
-                <div class="form-group">
+    <!-- FOOTER -->
+    <footer class="site-footer">
 
-                    <label for="contact-email">
-                        Your Email
-                    </label>
-
-                    <input
-                        type="email"
-                        id="contact-email"
-                        placeholder="Enter your email"
-                        required
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="contact-subject">
-                        Subject
-                    </label>
-
-                    <input
-                        type="text"
-                        id="contact-subject"
-                        placeholder="Enter message subject"
-                        required
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="contact-message">
-                        Your Message
-                    </label>
-
-                    <textarea
-                        id="contact-message"
-                        rows="6"
-                        placeholder="Write your message here..."
-                        required
-                    ></textarea>
-
-                </div>
-
-
-                <button type="submit" class="contact-submit">
-                    Prepare Message
-                </button>
-
-                <p id="contact-status" aria-live="polite"></p>
-
-            </form>
-
+        <div class="footer-brand">
+            <h2>VocaNexa AI</h2>
+            <p>Connecting Worlds Through Voice.</p>
+            <p>Breaking language barriers through intelligent technology.</p>
         </div>
 
-    </section>
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="translator.html">Translator</a>
+            <a href="voice-ai.html">Voice AI</a>
+            <a href="meetings.html">Meetings</a>
+        </div>
 
+        <div class="footer-links">
+            <h3>Company</h3>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Sign In</a>
+            <a href="signup.html">Create Account</a>
+        </div>
 
-    <!-- CLOSING SECTION -->
-    <section class="contact-bottom">
+        <div class="footer-links">
+            <h3>Legal</h3>
+            <a href="terms.html">Terms and Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
 
-        <h2>Thank You for Your Interest</h2>
-
-        <p>
-            Your ideas and feedback can help VocaNexa AI
-            continue developing innovative language technology.
+        <p class="copyright">
+            © 2027 VocaNexa AI. All rights reserved.
         </p>
 
-    </section>
+        <p class="creator-credit">
+            Made by PROMESSE Revival Omega
+        </p>
 
-</main>
-
-
-<!-- FOOTER -->
-<footer class="site-footer">
-
-    <div class="footer-brand">
-        <h2>VocaNexa AI</h2>
-        <p>Connecting Worlds Through Voice.</p>
-        <p>Breaking language barriers through intelligent technology.</p>
-    </div>
-
-    <div class="footer-links">
-        <h3>Explore</h3>
-        <a href="index.html">Home</a>
-        <a href="translator.html">Translator</a>
-        <a href="voice-ai.html">Voice AI</a>
-        <a href="meetings.html">Meetings</a>
-    </div>
-
-    <div class="footer-links">
-        <h3>Company</h3>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <a href="login.html">Sign In</a>
-        <a href="signup.html">Create Account</a>
-    </div>
-
-    <div class="footer-links">
-        <h3>Legal</h3>
-        <a href="terms.html">Terms and Conditions</a>
-        <a href="privacy.html">Privacy Policy</a>
-    </div>
-
-    <p class="copyright">
-        © 2026 VocaNexa AI. All rights reserved.
-    </p>
-
-    <p class="creator-credit">
-        Made by PROMESSE Revival Omega
-    </p>
-
-</footer>
+    </footer>
 
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
